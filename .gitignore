@@ -1,0 +1,12 @@
+.env
+*.log
+*.sqlite
+*.db
+data/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.bak
+.claude/
+node_modules/
+vendor/
